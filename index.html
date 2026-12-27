@@ -1,7 +1,7 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>BIZ WORDS</title>
-<meta name="claude:search" content="ビジネス・IT・DX・AIの初級50語を学ぶ単語帳アプリ。単語カード、4択テスト、用語一覧、学習記録があるネイビー基調のスマホ向け画面。">
+<meta name="claude:search" content="ビジネス・IT・DX・AIの初級50語、中級55語、上級45語を学ぶ単語帳アプリ。単語カード、4択テスト、用語一覧、学習記録があるネイビー基調のスマホ向け画面。">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <style>
 :root{--bg:#f2f4f8;--card:#fff;--ink:#14213d;--sub:#5b667a;--blue:#1f5fd1;--line:#dbe0ea;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -10,21 +10,21 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Hiragino Sans",sans-serif}
 main{max-width:520px;margin:auto;padding:16px 16px 96px}
 h1{font-size:20px;margin:0 0 12px}h2{font-size:28px;margin:0;line-height:1.4}
-button,select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:48px;touch-action:manipulation}
+textarea,button,select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:48px;touch-action:manipulation}
 .w{display:block;width:100%;margin:8px 0;text-align:left}.c{text-align:center}
 .p{background:var(--blue);border-color:var(--blue);color:var(--bg);font-weight:700}
 .box{background:var(--card);border-radius:14px;padding:20px;margin:12px 0;border-top:4px solid var(--blue)}
 .s{color:var(--sub);font-size:14px}.l{color:var(--blue);text-decoration:underline;border:0;background:none;padding:0;min-height:0}
 .row{display:flex;gap:8px}.row>*{flex:1}
 .ok{border:3px solid #23885a}.ng{border:3px solid #c5443c}
-progress{width:100%;accent-color:var(--blue)}
+table{width:100%;border-collapse:collapse;font-size:14px}td{border:1px solid var(--line);padding:6px;vertical-align:top}.nest{border:2px solid var(--blue);border-radius:10px;padding:8px;margin-top:8px}progress{width:100%;accent-color:var(--blue)}
 nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
-nav button{flex:1;border:0;padding:8px 0;font-size:14px}nav .on{color:var(--blue);font-weight:700}
+nav button{flex:1;border:0;padding:8px 0;font-size:12px}nav .on{color:var(--blue);font-weight:700}
 </style></head><body><main id="app">読み込み中…（この表示が消えない場合はSafariで開いてください）</main><nav id="nav"></nav>
 <script>
 var DATA=`#IT・DX基礎
 IT|Information Technology||情報技術|コンピュータやネットワークで情報を扱う技術の総称。通信を強調するとICT。|社内のパソコンや回線をIT部門が管理する
-DX|Digital Transformation|DX|デジタル変革|データと技術で事業や組織の仕組みそのものを変えること。デジタル化より広い変革。|Netflixが郵送DVDレンタルから動画配信へ事業を変えた
+DX|Digital Transformation|DX|デジタル変革|データとデジタル技術で製品・サービスやビジネスモデル、業務、組織、企業文化を変革し、競争上の優位性を確立すること。デジタル化より広い。|Netflixが郵送DVDレンタルから動画配信へ事業を変えた
 ICT|Information and Communication Technology|ICT|情報通信技術|ITのうち、人や機器の通信・つながりを重視した言葉。|学校でタブレットを配り、オンライン授業を行う
 クラウド|Cloud Computing||クラウドコンピューティング|ネット経由でサーバーやソフトウェアを必要な分だけ使う仕組み。|写真をiCloudに保存し、別の端末でも見る
 SaaS|Software as a Service|SaaS|サービスとしてのソフトウェア|クラウド上のソフトウェアを、導入せずネットで利用する提供形態。|SlackやGmailをブラウザからそのまま使う
@@ -43,7 +43,7 @@ SEO|Search Engine Optimization|SEO|検索エンジン最適化|検索結果で�
 #データ・AI
 ビッグデータ|Big Data||大量で多様なデータ|量が多く、種類も更新速度も多様なデータの集まり。|Suicaなどの大量の乗降記録を混雑の把握に使う
 データ分析|Data Analysis||データの解析|データから傾向や原因を読み取り、判断に役立てること。|スシローが販売データから流すネタを調整する
-AI|Artificial Intelligence|AI|人工知能|認識や判断など、人の知的な作業をコンピュータで行う技術の総称。|iPhoneの写真アプリが顔を見分ける
+AI|Artificial Intelligence|AI|人工知能|認識や判断など、人の知的な作業をコンピュータで行う技術の総称。確立した定義はなく、広い意味で使われる。|iPhoneの写真アプリが顔を見分ける
 機械学習|Machine Learning|ML|データから学ぶ技術|AIの一分野で、データから規則性を学んで予測や分類をする。|Gmailが迷惑メールを自動で振り分ける
 生成AI|Generative AI||文章や画像を作るAI|機械学習を使い、文章や画像などを新しく作り出すAI。|ChatGPTに企画案の文章を作ってもらう
 アルゴリズム|Algorithm||処理の手順|問題を解くための計算や処理の決まった手順。|TikTokが視聴傾向からおすすめの順番を決める
@@ -81,7 +81,146 @@ IoT|Internet of Things|IoT|モノのインターネット|家電や機械がネ�
 RPA|Robotic Process Automation|RPA|定型作業の自動化|決まったパソコン操作をソフトウェアのロボットが代行する。AIと違い基本は決めた手順通り。|銀行が帳票の転記作業を自動で処理する
 DX人材|DX Talent||DXを進める人|技術と業務の両方を理解し、DXを推進できる人。|小売企業が店舗経験とデータ分析を持つ社員を育てる`;
 
-var W=[],C=[];DATA.split('\n').forEach(function(l){if(l[0]=='#'){C.push(l.slice(1));return}var a=l.split('|');W.push({n:a[0],en:a[1],ab:a[2],ja:a[3],m:a[4],ex:a[5],c:C[C.length-1]})});
+var DATA2=`#IT・DX基礎
+IaaS|Infrastructure as a Service|IaaS|サービスとしての基盤|サーバーや保存領域などの土台をネット経由で借りる。OSから上は利用者が管理。|通販会社がAmazon EC2でサーバーを借り、セール時だけ増やす
+PaaS|Platform as a Service|PaaS|サービスとしての開発環境|アプリを動かす環境まで用意され、開発に集中できる。|開発チームがGoogle App Engineにコードを載せて公開する
+SSO|Single Sign-On|SSO|一度で済むログイン|1回の認証で複数のサービスを使える仕組み。|社員がOktaに一度ログインし、勤怠もメールも使う
+ゼロトラスト|Zero Trust||何も信用しない安全対策|社内ネットワークでも信用せず、利用のたびに確認するセキュリティの考え方。|在宅勤務で本人と端末を毎回確認してから社内資料を開かせる
+データ連携|Data Integration||データのつなぎ合わせ|別々のシステムのデータを受け渡して使えるようにすること。APIは手段の一つ。|ネット注文が入ると在庫と会計にも自動で反映する
+レガシーシステム|Legacy System||老朽化した仕組み|古く複雑になり、改修や連携が難しいシステム。DXの妨げになりやすい。|担当者しか分からない古い基幹システムを刷新する
+ERP|Enterprise Resource Planning|ERP|基幹業務の統合管理|会計、人事、販売、在庫の情報を一つにまとめて管理する仕組み。|SAPのERPで、販売すると在庫と売上が同時に更新される
+SCM|Supply Chain Management|SCM|供給の流れの管理|仕入れから製造、配送、販売までを通して最適化する。社内中心のERPより取引先まで広い。|コンビニが販売数をもとに発注と配送を調整し欠品を防ぐ
+#マーケティング
+4P|Product, Price, Place, Promotion|4P|売り方の4要素|製品、価格、流通、販促を組み合わせて考える枠組み。|飲料の味、値段、置く店、宣伝をそろえて決める
+STP分析|Segmentation, Targeting, Positioning|STP|誰にどう選ばれるかの分析|市場を分け、狙いを決め、競合との立ち位置を定める。その後に4Pを考える。|低価格の服で若い家族層を狙う立ち位置を決める
+ペルソナ|Persona||代表的な顧客像|ターゲットを一人の人物として具体化したもの。|「就活中の大学3年生、通学中にスマホで情報収集」と設定する
+カスタマージャーニー|Customer Journey||顧客がたどる道のり|認知から比較、購入、継続までの行動と気持ちの流れ。|SNSで知り、口コミを比べ、アプリで購入するまでを整理する
+MA|Marketing Automation|MA|販促の自動化|見込み客の行動に応じた連絡などを自動化する（合併・買収のM&Aとは別）。主に商談前を担う。|資料請求した人にHubSpotで案内メールを順に送る
+CAC|Customer Acquisition Cost|CAC|顧客獲得コスト|新規顧客1人あたりの営業・販促費。LTVが上回るかを見る。|販促と営業に100万円かけ50人獲得ならCACは2万円
+CPA|Cost Per Acquisition / Cost Per Action|CPA|成果1件の費用|主に広告で、登録や購入など1件を得た費用（公認会計士のCPAとは別）。CACより対象が狭いことが多い。|広告費10万円で登録50件ならCPAは2,000円
+ROAS|Return On Advertising Spend|ROAS|広告費用対効果|広告費に対する売上の割合。ROIは利益で見る点が違う。|広告費10万円で売上40万円ならROASは400%
+#データ・AI
+教師あり学習|Supervised Learning||正解つきの学習|正解がついたデータから予測や分類を学ぶ機械学習。|過去の「迷惑メールか否か」を学び判定する
+教師なし学習|Unsupervised Learning||正解なしの学習|正解なしのデータから、似たものの集まりや傾向を見つける。|購買履歴から似た顧客のグループを見つける
+深層学習|Deep Learning|DL|ディープラーニング|多層のニューラルネットワークを使う機械学習の一種。画像や言葉が得意。|Google翻訳が文の意味をくみ取って訳す
+NLP|Natural Language Processing|NLP|自然言語処理|人の話す言葉や文章をコンピュータで扱う技術。|問い合わせ文を内容ごとに自動で仕分ける
+LLM|Large Language Model|LLM|大規模言語モデル|大量の文章から学んだ言語のAI。生成AIの中の文章担当の中核。|ChatGPTやClaudeが文章の要約や下書きをする
+データクレンジング|Data Cleansing||データの掃除|重複や誤り、表記の揺れを直して分析できる状態にする。|「(株)」と「株式会社」で二重登録された顧客をまとめる
+データ可視化|Data Visualization||データの見える化|数値をグラフや図にして、傾向を一目で分かるようにする。|TableauやPower BIで店舗別の売上を一覧画面にする
+A/Bテスト|A/B Testing||2案の比較実験|利用者を分けて2案を見せ、成果の良い方を選ぶ。|通販サイトが購入ボタンの色を2種類試し、購入率を比べる
+#システム・開発
+フロントエンド|Front End||画面側|利用者の目に見え、操作する部分の開発。|通販アプリの商品一覧やボタンを作る
+バックエンド|Back End||裏側の処理|画面の裏でデータ保存や計算をする部分の開発。|注文を受けて在庫を減らし、決済する
+SQL|Structured Query Language|SQL|データベースへの命令言語|データベースの検索、追加、更新を指示する言語。営業のSQL（営業）とは別。|担当者が先月2回以上買った顧客を抽出する
+Git|Git||変更履歴の管理ツール|ファイルの変更を記録し、戻したり共同作業したりできる。GitHubはそれを預ける場。|開発者が修正を記録し、GitHubで共有する
+アジャイル開発|Agile Development||小刻みな開発|短い期間で作って確かめ、改善を重ねる進め方。|2週間ごとに機能を公開し、利用者の声で直す
+CI/CD|Continuous Integration / Continuous Delivery|CI/CD|自動の確認と配信|変更をこまめに統合して自動テストし、公開できる状態まで進める。|GitHub Actionsでコード更新のたびに自動テストする
+コンテナ|Container||動作環境の箱詰め|アプリと必要な部品をまとめ、どこでも同じように動かす技術。|Dockerで開発用PCと本番の環境をそろえる
+マイクロサービス|Microservices||小さな部品への分割|機能ごとに独立した小さなサービスに分け、個別に更新できる設計。|Netflixが機能を多数のサービスに分けて運用する
+#ビジネスモデル
+マーケットプレイス|Marketplace||売買の場|複数の売り手と買い手が取引するプラットフォームの一種。|Amazonマーケットプレイスに外部の店が出品する
+ネットワーク効果|Network Effect||人が増えるほど便利に|利用者が増えるほどサービスの価値が高まること。|友人の多くがLINEを使うので自分も使う
+二面市場|Two-sided Market||2種類の客を結ぶ市場|異なる2つの利用者層がいて、一方が増えると他方の価値が上がる。|Uber Eatsは店が増えると注文者に、注文者が増えると店に魅力が出る
+リカーリングモデル|Recurring Revenue Model||継続的に収益が入る形|繰り返し収入が生まれる形全般。定額のサブスクリプションや使用量課金を含む。|プリンター本体を売った後、インクで継続して稼ぐ
+ARR|Annual Recurring Revenue|ARR|年間経常収益|毎年繰り返し入る見込みの収益。一度きりの売上は除く。|SaaS企業が月額契約を年額換算して成長を示す
+MRR|Monthly Recurring Revenue|MRR|月間経常収益|毎月繰り返し入る収益。単純にはARRの12分の1。|月1,000円の契約が500件ならMRRは50万円
+ユニットエコノミクス|Unit Economics||顧客1人あたりの採算|顧客1人など最小単位で儲かるかを見る。LTV÷CACが3以上が一つの目安。|LTV6万円、CAC2万円なら3倍と判断する
+#経営・戦略
+SWOT分析|SWOT Analysis|SWOT|強み弱み機会脅威の分析|社内の強み・弱みと、社外の機会・脅威を整理する。|老舗企業が知名度を強み、ネット販売の遅れを弱みと整理する
+3C分析|3C Analysis|3C|顧客・競合・自社の分析|顧客、競合、自社の3点から勝ち方を探る。|新しいカフェが客層、近隣店、自店の強みを比べる
+PEST分析|PEST Analysis|PEST|外部環境の分析|政治、経済、社会、技術の大きな変化を読む。|人口減少やAIの普及が事業に与える影響を考える
+バリューチェーン|Value Chain||価値の連鎖|社内の活動のどこで価値が生まれるかを見る。モノの流れを扱うSCMとは視点が違う。|ユニクロを企画、生産、物流、販売に分けて強みを探す
+OKR|Objectives and Key Results|OKR|目標と主要な成果|挑戦的な目標と、達成を測る成果を組にする。KPIは日々の状態を測る指標。|Googleが目標共有の手法として活用する
+アライアンス|Alliance||企業提携|企業が独立したまま協力すること。買収とは違う。|トヨタとスズキが資本提携して技術面で協力する
+#営業・顧客管理
+SFA|Sales Force Automation|SFA|営業支援の仕組み|商談の進み具合や営業活動を記録し共有する。CRMの中の営業担当向け機能に近い。|SalesforceのSales Cloudで商談状況をチームで見る
+インサイドセールス|Inside Sales||社内型の営業|電話やメール、オンラインで見込み客に対応する営業。|資料請求した企業に電話で課題を聞き、商談を設定する
+フィールドセールス|Field Sales||訪問・商談型の営業|商談や提案、契約を担う営業。訪問に加えオンラインも使う。|引き継いだ企業を訪ね、提案して契約する
+リードナーチャリング|Lead Nurturing||見込み客の育成|役立つ情報を届け、購入の検討を深めてもらう活動。|セミナー参加者に事例を定期的に送る
+MQL|Marketing Qualified Lead|MQL|営業に渡せる見込み客|マーケティング活動で関心が高いと判断したリード。|料金ページを何度も見て資料請求した人を営業に引き継ぐ
+#最新技術・トレンド
+5G|5th Generation|5G|第5世代移動通信|高速、低遅延、多数の機器の同時接続が特長の通信規格。|工場の多数の機器を無線でつなぐ
+エッジコンピューティング|Edge Computing||現場の近くで処理|データを遠くのサーバーに送る前に、機器の近くで処理して遅れを減らす。|工場のカメラがその場で不良品を判定する
+デジタルツイン|Digital Twin||現実の双子をデータで再現|現実の物や場所を仮想空間に再現し、実データで試す。|国土交通省のPLATEAUの3D都市モデルを防災の検討に使う
+AR|Augmented Reality|AR|拡張現実|現実の映像に情報やCGを重ねる。|IKEAのアプリで部屋に家具を置いた様子を確かめる
+VR|Virtual Reality|VR|仮想現実|ゴーグルなどで作られた仮想空間に入り込む。ARは現実が土台。|Meta Questを使い接客や安全の研修をする`;
+var DATA3=`#IT・DX基礎
+iPaaS|Integration Platform as a Service|iPaaS|連携の基盤サービス|複数のクラウドや社内システムをつなぐサービス。連携先の仕様変更への対応が課題。|WorkatoでCRMの受注を会計ソフトへ自動登録する
+IDaaS|Identity as a Service|IDaaS|ID管理サービス|アカウント、権限、認証をクラウドで管理する。SSOはその機能の一つ。停止時の影響が大きい。|OktaやMicrosoft Entra IDで退職者の利用権限をまとめて止める
+API Gateway|API Gateway||APIの受付窓口|APIへの要求を一か所で受け、認証や回数制限、振り分けを行う。|Amazon API Gatewayで外部アプリからの過剰な呼び出しを制限する
+データウェアハウス|Data Warehouse|DWH|分析用データ倉庫|整理・加工したデータを分析しやすく蓄える。設計の手間がかかる。|SnowflakeやBigQueryに売上を集め、経営会議の数値をそろえる
+データレイク|Data Lake||生データの貯蔵庫|画像や記録などを元の形のまま大量に蓄える。管理しないと使えないデータ置き場になる。|Amazon S3に操作記録を保存し、後で分析に使う
+#マーケティング
+CDP|Customer Data Platform|CDP|顧客データ基盤|複数の接点の顧客データを個人ごとに統合する。同意の管理が必要。|Treasure DataでECと店舗の購買履歴をまとめる
+アトリビューション分析|Attribution Analysis||成果の貢献度分析|成果までに触れた広告や接点へ貢献を割り振る。因果の証明ではない。|SNS広告で知り検索広告で購入した人の貢献を両方に配分する
+MMM|Marketing Mix Modeling|MMM|マーケティングミックス分析|集計データから広告や価格が売上に与えた影響を統計的に推定する。|GoogleのMeridianのような道具でテレビとネットの予算配分を検討する
+コホート分析|Cohort Analysis||同期グループ分析|登録月などが同じ集団の行動を時間の経過で追う。|4月登録者と5月登録者の継続率を比べる
+チャーンレート|Churn Rate||解約率|一定期間に離れた顧客や収益の割合。何を分母にするかで値が変わる。|月初1,000人のうち30人が解約すれば3%
+パーソナライゼーション|Personalization||一人ひとりへの最適化|利用者の行動に合わせて内容を変える。過度な追跡は不信を招く。|Amazonが閲覧や購入の履歴から商品を薦める
+インクリメンタリティテスト|Incrementality Test||広告の純増効果の検証|広告を見せる群と見せない群を比べ、広告がなければ起きなかった成果を測る。|Google広告のコンバージョンリフト調査で純増を確かめる
+#データ・AI
+RAG|Retrieval-Augmented Generation|RAG|検索拡張生成|関連文書を検索し、それを基に生成AIが回答する。元の文書が古いと誤る。|Amazon Bedrockのナレッジベースで社内マニュアルを参照し問い合わせに答える
+ベクトルデータベース|Vector Database||意味で探すデータベース|数値の並びを保存し、意味の近いものを探す。|Pineconeで言い回しが違っても似た質問の回答を見つける
+Embedding|Embedding||埋め込み表現|文章や画像の特徴を数値の並びに変換したもの。|「解約したい」と「退会方法」を近い数値にする
+ファインチューニング|Fine-tuning||追加学習による調整|学習済みモデルを目的のデータで追加学習する。文体や形式の調整向きで、最新情報の参照はRAGが向く。|問い合わせの分類例を学ばせ、社内の区分で仕分ける
+推論|Inference||学習済みモデルの実行|学習を終えたモデルが入力に答えを出す段階。利用量に応じた費用と速度が課題。|決済のたびに不正の可能性を判定する
+MLOps|Machine Learning Operations|MLOps|機械学習の運用|モデルの開発、配備、監視、再学習を継続的に回す。DevOpsに加えデータと精度も管理する。|Amazon SageMakerとMLflowで需要予測モデルの版や精度の変化を追う
+強化学習|Reinforcement Learning||報酬による学習|試行錯誤し、得られる報酬が大きくなる行動を学ぶ。正解を直接教える教師あり学習と違う。|AlphaGoが対局を重ねて打ち方を改善した
+説明可能なAI|Explainable AI|XAI|判断理由を示すAI|AIの出力に何が影響したかを人が理解できるようにする。説明が完全とは限らない。|融資審査で判定に効いた項目を担当者が確認する
+マルチモーダルAI|Multimodal AI||複数の形式を扱うAI|文章、画像、音声などをまとめて扱う。文章だけの生成AIより入力の幅が広い。|Geminiに製品写真を見せて説明文を作る
+#システム・開発
+Kubernetes|Kubernetes|K8s|コンテナの自動管理|多数のコンテナの配置、復旧、増減を自動化する。運用の学習負担が大きい。|Google Kubernetes Engineでアクセス増に合わせ台数を増やす
+サーバーレスアーキテクチャ|Serverless Architecture||サーバー管理不要の設計|サーバーはあるが管理を事業者に任せ、実行した分を支払う。起動の遅れに注意。|AWS Lambdaで画像が投稿されたときだけ縮小処理を動かす
+IaC|Infrastructure as Code|IaC|コードによる基盤管理|サーバーなどの構成をコードで定義し、同じ環境を再現する。|Terraformで検証用と本番用の環境を同じ定義から作る
+DevOps|Development and Operations|DevOps|開発と運用の協力|開発と運用が一体で、速く安定して改善する考え方と実践。CI/CDは手段。|開発担当も本番の障害監視に参加する
+イベント駆動アーキテクチャ|Event-Driven Architecture|EDA|出来事を合図にする設計|出来事の通知をきっかけに各処理が動く。流れの追跡が難しい。|注文発生を合図に決済、在庫、通知が動く
+OAuth 2.0|OAuth 2.0||権限を委ねる仕組み|パスワードを渡さずに、別のアプリへ限定した権限を与える。本人確認そのものの規格ではない。|予定管理アプリにGoogleカレンダーの閲覧を許可する
+Webhook|Webhook||出来事の自動通知|出来事が起きた側が、指定先のURLへ通知を送る。こちらから問い合わせるAPI呼び出しと向きが逆。|Stripeが支払い完了を通販システムへ知らせる
+ETL / ELT|Extract, Transform, Load / Extract, Load, Transform|ETL/ELT|データの抽出・変換・格納|ETLは変換してから格納し、ELTは格納してから変換する。|各店の売上をDWHへ入れた後、dbtで形をそろえる
+#ビジネスモデル
+GMV|Gross Merchandise Value|GMV|流通取引総額|場で取引された商品の総額。運営会社の売上高とは違う。|メルカリがGMVを事業の規模の指標として開示する
+Take Rate|Take Rate||手数料などの取り分率|収益をGMVで割った割合。上げすぎると出品者が離れる。|GMV100億円、収益10億円なら10%
+NRR|Net Revenue Retention|NRR|売上継続率|既存顧客の継続収益が、増額・減額・解約を反映して前の時点の何%か。新規は除く。|100万円が増額20万円、減少10万円で110%
+CAC Payback Period|CAC Payback Period||獲得費用の回収期間|CACを顧客1人の月間粗利などで回収する月数。短いほど資金繰りが楽。|CAC6万円、月の粗利5千円なら12か月
+Contribution Margin|Contribution Margin||限界利益|売上高から変動費を引いた利益。固定費の回収に充てる。|価格1,000円、変動費400円なら600円
+#経営・戦略
+経済的な堀|Economic Moat||競合を防ぐ参入障壁|長く利益を守る構造的な競争優位性。ネットワーク効果や乗り換え費用など。|利用者と加盟店が多い決済サービスは追いつかれにくい
+ブルーオーシャン戦略|Blue Ocean Strategy||競争のない市場を作る戦略|新しい価値で競争の激しくない市場を開く。成功後は模倣される。|任天堂Wiiがゲームをしない層にも体感操作で広げた例が知られる
+ダイナミック・ケイパビリティ|Dynamic Capability||変化に合わせる能力|変化を察知し、機会をつかみ、組織や資源を組み替える力。|富士フイルムが写真の技術を化粧品や医療へ展開した
+シナリオプランニング|Scenario Planning||複数の未来への備え|起こりうる複数の将来を描き、対応を考える。予測を当てる手法ではない。|石油会社Shellが長年活用している
+#営業・顧客管理
+ABM|Account Based Marketing|ABM|企業を絞る営業・販促|重点企業を決め、営業と販促が一緒に働きかける。対象外を逃す面もある。|大口候補10社ごとに専用の提案資料を作る
+SQL（営業）|Sales Qualified Lead|SQL|営業が追うと認めた見込み客|営業が商談対象と判断したリード。MQLの次の段階で、データベース言語のSQLとは別。|予算と導入時期を確認できた相手を商談に進める
+Pipeline Velocity|Pipeline Velocity||営業パイプライン速度|商談数×平均単価×受注率÷営業期間。1日などに生む売上の目安。|20件×50万円×25%÷50日で1日5万円
+#最新技術・トレンド
+フェデレーテッドラーニング|Federated Learning||分散したままの学習|データを集めず、各端末で学習して更新内容を統合する。漏えい対策は別途必要。|GoogleがキーボードアプリGboardの予測改善に活用する
+合成データ|Synthetic Data||人工的に作ったデータ|実データの特徴をまねたり模擬環境で作る。偏りも引き継ぎうる。|NVIDIA Omniverseで不良品画像を作り検査AIを学習させる
+コンフィデンシャルコンピューティング|Confidential Computing||処理中のデータ保護|隔離された領域で処理し、使用中のデータも守る。|Azureの機密コンピューティングで個人情報を分析する
+エージェント型AI|Agentic AI||目標に向け自律的に動くAI|計画し、道具を使い、複数の手順を実行する。権限の制限と人の確認が必要。|Claude Codeが指示に沿ってコードを調べ修正する`;
+var TB=[
+'クラウドと連携|用語=役割|SaaS=完成ソフト|PaaS=開発環境|IaaS=基盤|iPaaS=サービス同士の連携',
+'蓄積の違い|用語=データ|データウェアハウス=整理済みで分析用|データレイク=元の形のまま',
+'APIと認証|用語=役割|API=機能を呼び出す約束|API Gateway=受付と制限|IDaaS=ID管理の基盤|SSO=一度のログイン',
+'顧客データ|用語=役割|CRM=関係の管理|CDP=データの統合|MA=連絡の自動化',
+'広告の測定|用語=分かること|CPA=1件の費用|ROAS=広告費と売上|アトリビューション分析=接点の配分|インクリメンタリティテスト=純増|MMM=全体の予算効果',
+'継続の分析|用語=役割|コホート分析=集団の推移を追う|チャーンレート=離れた割合を測る',
+'生成AIの改善|用語=方法|RAG=文書を検索して渡す|ファインチューニング=モデルを追加学習',
+'意味検索の流れ|順番=担当|1=Embedding|2=ベクトルデータベース|3=RAG',
+'学習と運用|用語=特徴|教師あり学習=正解から学ぶ|強化学習=報酬から学ぶ|DevOps=開発と運用|MLOps=モデルとデータも運用',
+'取引と利益|用語=意味|GMV=取引総額|Take Rate=収益÷GMV|Contribution Margin=売上高−変動費',
+'継続収益|用語=意味|MRR=月の継続収益|ARR=年換算|NRR=既存顧客の維持と拡大',
+'投資回収|用語=見ること|CAC=獲得費用|CAC Payback Period=回収の速さ|LTV=全期間の価値',
+'戦略の枠組み|用語=使う場面|PEST分析=社会の変化|3C分析=市場と競合|SWOT分析=自社の打ち手の整理',
+'競争の考え方|用語=焦点|競争優位性=今の強み|経済的な堀=長く守る構造|ブルーオーシャン戦略=競争の少ない市場を作る',
+'クラウドの3形態|形態=借りるもの=自分で管理|IaaS=サーバーなど土台=OS・アプリ・データ|PaaS=開発・実行環境=アプリ・データ|SaaS=完成したソフト=使い方とデータ',
+'AIの関係|用語=範囲|AI=いちばん広い|機械学習=AIの一部|深層学習=機械学習の一部',
+'顧客を扱う仕組み|用語=主な役割|MA=商談前の育成|SFA=商談の管理|CRM=購入後も含む関係づくり',
+'KPIとOKR|用語=目的|KPI=日々の進み具合を測る|OKR=挑戦的な目標に集中する',
+'獲得と価値|用語=意味|CAC=顧客1人の獲得費用|LTV=顧客1人がもたらす価値',
+'場のビジネス|用語=関係|プラットフォーム=土台全般|マーケットプレイス=売買の場|ネットワーク効果=人が増え価値が上がる働き'];
+function table(n){return TB.map(function(t){var r=t.split('|'),title=r.shift();if(!r.some(function(x){return x.split('=')[0]==n}))return'';return '<p><b>比較：'+title+'</b></p><table>'+r.map(function(x){return '<tr>'+x.split('=').map(function(c){return '<td>'+(c in by&&c!=n?btn('d',by[c],c,'l'):c)+'</td>'}).join('')+'</tr>'}).join('')+'</table>'+(title=='AIの関係'?'<div class="nest">AI<div class="nest">機械学習<div class="nest">深層学習</div></div></div>':'')}).join('')}
+var W=[],C=[];[DATA,DATA2,DATA3].forEach(function(d,lv){var c;d.split('\n').forEach(function(l){if(l[0]=='#'){c=l.slice(1);if(C.indexOf(c)<0)C.push(c);return}var a=l.split('|');W.push({n:a[0],en:a[1],ab:a[2],ja:a[3],m:a[4],ex:a[5],c:c,lv:lv+1})})});
+var lv=0,LV=['すべて','初級','中級','上級'];
 var KEY='bizwords-v1',S={k:{},a:0,r:0},saveOK=true;
 try{var t=localStorage.getItem(KEY);if(t)S=JSON.parse(t)}catch(e){saveOK=false}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saveOK=false}}
@@ -90,46 +229,96 @@ var by={};W.forEach(function(w,i){by[w.n]=i});
 var re=new RegExp(Object.keys(by).filter(function(n){return /[^A-Za-z]/.test(n)}).sort(function(a,b){return b.length-a.length}).join('|')+'|[A-Za-z]+','g');
 function link(s,self){return s.replace(re,function(x){return x in by&&x!=self?'<button class="l" data-a="d" data-v="'+by[x]+'">'+x+'</button>':x})}
 function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.random()*(i+1)|0,t=a[i];a[i]=a[j];a[j]=t}return a}
-function pool(){return W.map(function(w,i){return i}).filter(function(i){return cat=='all'||W[i].c==cat})}
+function pool(){return W.map(function(w,i){return i}).filter(function(i){return (!lv||W[i].lv==lv)&&(cat=='all'||W[i].c==cat)})}
 function deck(){var p=shuf(pool());return [0,undefined,1].reduce(function(o,v){return o.concat(p.filter(function(i){return S.k[W[i].n]===v}))},[])}
 function btn(a,v,label,cls){return '<button class="'+(cls||'w')+'" data-a="'+a+'" data-v="'+v+'">'+label+'</button>'}
-function sel(){return '<select class="w" id="cat">'+['all'].concat(C).map(function(c){return '<option value="'+c+'"'+(c==cat?' selected':'')+'>'+(c=='all'?'全分野（ランダム）':c)+'</option>'}).join('')+'</select>'}
+function sel(){return '<div class="row">'+LV.map(function(n,i){return btn('lv',i,n,i==lv?'p':'c')}).join('')+'</div><select class="w" id="cat">'+['all'].concat(C).map(function(c){return '<option value="'+c+'"'+(c==cat?' selected':'')+'>'+(c=='all'?'全分野（ランダム）':c)+'</option>'}).join('')+'</select>'}
+var NS='NIST SP 800-145',SRC={DX:'経済産業省のDX定義',クラウド:NS,SaaS:NS,PaaS:NS,IaaS:NS,ゼロトラスト:'NIST SP 800-207',MQL:'Salesforce公式ブログ','SQL（営業）':'Salesforce公式ブログ',ROAS:'Google広告ヘルプ','Pipeline Velocity':'Salesforce公式ブログ',RAG:'AWS公式ガイダンス',AI:'総務省 情報通信白書',機械学習:'総務省 情報通信白書',深層学習:'総務省 情報通信白書',教師あり学習:'IPA・総務省の資料',教師なし学習:'IPA・総務省の資料',ファインチューニング:'AWS公式ガイダンス',CPA:'Google広告ヘルプ',NRR:'StripeとRecurlyの公式解説','Contribution Margin':'J-Net21と会計ソフト会社の解説'};
 function info(w){var rel=[];(w.m+w.ex).replace(re,function(x){if(x in by&&x!=w.n&&rel.indexOf(x)<0)rel.push(x)});
+TB.forEach(function(t){var m=t.split('|').slice(2).map(function(x){return x.split('=')[0]});if(m.indexOf(w.n)>=0)m.forEach(function(n){if(n in by&&n!=w.n&&rel.indexOf(n)<0)rel.push(n)})});
 W.forEach(function(o){if(rel.length<3&&o.c==w.c&&o!=w&&rel.indexOf(o.n)<0)rel.push(o.n)});
-return '<p class="s">'+w.en+(w.ab?'（略称 '+w.ab+'）':'')+'<br>'+w.ja+'</p><p><b>意味</b><br>'+link(w.m,w.n)+'</p><p><b>具体例</b><br>'+link(w.ex,w.n)+'</p><p><b>関連用語</b><br>'+rel.map(function(n){return btn('d',by[n],n,'l')}).join('　')+'</p>'}
+return '<p class="s">'+w.en+(w.ab?'（略称 '+w.ab+'）':'')+'<br>'+w.ja+'</p><p><b>意味</b><br>'+link(w.m,w.n)+'</p><p><b>具体例</b><br>'+link(w.ex,w.n)+'</p><p><b>関連用語</b><br>'+rel.map(function(n){return btn('d',by[n],n,'l')}).join('　')+'</p>'+table(w.n)+'<p class="s">定義の照合：'+(SRC[w.n]?SRC[w.n]+'（2026年12月）':'未照合')+'</p>'}
 function card(){if(!queue)queue=deck();var h=sel();if(!queue.length)return h+'<div class="box">この回は終了です。</div>'+btn('again',0,'もう一度学習する','w c p');
-var w=W[queue[0]];h+='<p class="s">残り '+queue.length+'枚・'+w.c+'</p><div class="box"><h2>'+w.n+'</h2><p class="s">'+w.en+'</p>'+(open?info(w):'<p>意味と例を思い出してから、答えを見ましょう。</p>')+'</div>';
+var w=W[queue[0]];h+='<p class="s">残り '+queue.length+'枚・'+LV[w.lv]+'・'+w.c+'</p><div class="box"><h2>'+w.n+'</h2><p class="s">'+w.en+'</p>'+(open?info(w):'<p>意味と例を思い出してから、答えを見ましょう。</p>')+'</div>';
 return h+(open?'<div class="row">'+btn('mark',0,'まだ覚えていない','c')+btn('mark',1,'覚えた','p')+'</div>':btn('flip',0,'答えを見る','w c p'))}
+// 紛らわしい組は同じ問題の選択肢に並べない
+var GRP='サブスクリプション,リカーリングモデル|CRM,顧客管理,SFA,MA,CDP|MA,リードナーチャリング|システム,ソフトウェア,ハードウェア|IT,ICT|DX,デジタル化,DX人材|クラウド,SaaS,PaaS,IaaS,サーバーレスアーキテクチャ|AI,機械学習,深層学習,生成AI,LLM,マルチモーダルAI,エージェント型AI,NLP,推論|教師あり学習,教師なし学習,強化学習,ファインチューニング,フェデレーテッドラーニング|マーケット,マーケティング,ブランディング,広告|ターゲット,セグメンテーション,ペルソナ,STP分析|プラットフォーム,プラットフォームビジネス,マーケットプレイス,二面市場,ネットワーク効果|CPA,CAC,CAC Payback Period|ROI,ROAS|UI,UX,フロントエンド|ビッグデータ,データ分析,データ可視化,コホート分析|データベース,SQL,データウェアハウス,データレイク|リード,MQL,SQL（営業）|競争優位性,経済的な堀,経営戦略,ブルーオーシャン戦略|RAG,Embedding,ベクトルデータベース|DevOps,MLOps,CI/CD,アジャイル開発|API,API Gateway,データ連携,iPaaS,Webhook,ETL / ELT|SSO,IDaaS,OAuth 2.0|KPI,OKR|AR,VR,デジタルツイン|アトリビューション分析,MMM,インクリメンタリティテスト,A/Bテスト|ARR,MRR,NRR,リカーリングモデル|LTV,ユニットエコノミクス,Contribution Margin|GMV,Take Rate|3C分析,SWOT分析,PEST分析,4P|営業プロセス,Pipeline Velocity,インサイドセールス,フィールドセールス|コンテナ,Kubernetes,マイクロサービス|エッジコンピューティング,IoT,5G'.split('|').map(function(g){return g.split(',')});
+function similar(a,b){return GRP.some(function(g){return g.indexOf(a)>=0&&g.indexOf(b)>=0})}
 function makeQuiz(){var ids=shuf(pool()).sort(function(a,b){return (S.k[W[a].n]===1)-(S.k[W[b].n]===1)}).slice(0,10);
-quiz={i:0,score:0,miss:[],pick:null,list:shuf(ids).map(function(id,n){var others=shuf(W.map(function(w,i){return i}).filter(function(i){return i!=id})).slice(0,3);return {id:id,scene:n%2,opts:shuf(others.concat(id))}})}}
+quiz={i:0,score:0,miss:[],pick:null,list:shuf(ids).map(function(id,n){var others=shuf(W.map(function(w,i){return i}).filter(function(i){return i!=id&&W[i].lv==W[id].lv&&!similar(W[i].n,W[id].n)})).reduce(function(o,i){if(o.length<3&&!o.some(function(j){return similar(W[i].n,W[j].n)}))o.push(i);return o},[]);return {id:id,scene:n%2,opts:shuf(others.concat(id))}})}}
 function test(){if(!quiz)return sel()+'<div class="box">意味の問題とビジネス場面の問題を混ぜて、最大10問出題します。</div>'+btn('start',0,'テストを始める','w c p');
 var z=quiz;if(z.i>=z.list.length)return '<div class="box"><h2>'+z.score+' / '+z.list.length+'</h2><p>正答率 '+Math.round(z.score/z.list.length*100)+'%</p></div><p>間違えた単語</p>'+(z.miss.map(function(i){return btn('d',i,W[i].n)}).join('')||'<p>ありません</p>')+btn('reset',0,'もう一度テストする','w c p');
 var x=z.list[z.i],w=W[x.id],text=(x.scene?w.ex:w.m).split(w.n).join('○○');
 var h='<p class="s">'+(z.i+1)+' / '+z.list.length+'問</p><div class="box"><p class="s">'+(x.scene?'次の場面に最も関係する用語は？':'次の意味を表す用語は？')+'</p><p>'+text+'</p></div>';
 x.opts.forEach(function(o){h+=btn('ans',o,W[o].n,'w'+(z.pick===null?'':o==x.id?' ok':o==z.pick?' ng':''))});
 if(z.pick!==null)h+='<p><b>'+(z.pick==x.id?'正解':'不正解。正解は「'+w.n+'」')+'</b><br>'+w.m+'</p>'+btn('next',0,'次へ','w c p');return h}
-function rows(){return pool().filter(function(i){var w=W[i];return (w.n+w.en+w.ja+w.ab).toLowerCase().indexOf(q.toLowerCase())>=0}).map(function(i){var w=W[i];return btn('d',i,'<b>'+w.n+'</b>'+(S.k[w.n]===1?' ✓':'')+'<br><span class="s">'+w.ja+'</span>')}).join('')||'<p>該当する用語がありません</p>'}
-function stats(){function n(v){return W.filter(function(w){return S.k[w.n]===1&&(!v||w.c==v)}).length}
-var h='<div class="box"><p>覚えた単語 <b>'+n()+'</b>語<br>未習得 <b>'+(W.length-n())+'</b>語<br>テスト解答数 <b>'+S.a+'</b>問<br>正答率 <b>'+(S.a?Math.round(S.r/S.a*100)+'%':'—')+'</b></p></div>';
-C.forEach(function(c){var t=W.filter(function(w){return w.c==c}).length;h+='<p>'+c+'　'+n(c)+'/'+t+'<progress max="'+t+'" value="'+n(c)+'"></progress></p>'});
+function rows(){return pool().filter(function(i){var w=W[i];return (w.n+w.en+w.ja+w.ab).toLowerCase().indexOf(q.toLowerCase())>=0}).map(function(i){var w=W[i];return btn('d',i,'<b>'+w.n+'</b>　<span class="s">'+LV[w.lv]+'</span>'+(S.k[w.n]===1?' ✓':'')+'<br><span class="s">'+w.ja+'</span>')}).join('')||'<p>該当する用語がありません</p>'}
+function stats(){function known(l){return l.filter(function(w){return S.k[w.n]===1}).length}
+var h='<div class="box"><p>テスト解答数 <b>'+S.a+'</b>問<br>正答率 <b>'+(S.a?Math.round(S.r/S.a*100)+'%':'—')+'</b></p></div>';
+[1,2,3].forEach(function(n){var l=W.filter(function(w){return w.lv==n});h+='<div class="box"><p><b>'+LV[n]+'</b>　覚えた '+known(l)+'語／未習得 '+(l.length-known(l))+'語</p>';C.forEach(function(c){var t=l.filter(function(w){return w.c==c});h+='<p>'+c+'　'+known(t)+'/'+t.length+'<progress max="'+t.length+'" value="'+known(t)+'"></progress></p>'});h+='</div>'});
+h+='<div class="box"><p><b>バックアップ</b><br>文字列をコピーして、メモアプリなどに保存してください。</p>'+btn('exp',0,'記録を書き出す')+'<textarea class="w" id="bk" rows="4" placeholder="復元するときはここに貼り付け">'+esc(bk)+'</textarea>'+btn('imp',0,S.imp?'上書きして復元（もう一度タップ）':'貼り付けた記録を復元')+'<p>'+msg+'</p></div>';
 return h+btn('wipe',0,S.confirm?'本当に消す（もう一度タップ）':'学習記録を消去')}
-var TABS=[['card','単語カード'],['test','テスト'],['list','用語一覧'],['stats','学習記録']];
+
+// ケーススタディ（すべて架空の企業）。o があれば選択式で先頭が正解。src は参考情報源（ファクトチェック時に記入）
+var CF=['IT・DX導入','マーケティング','データ・AI活用','ビジネスモデル・収益構造','経営戦略・競争優位性'];
+var CS=[
+{f:0,l:1,t:'Excel頼みの顧客管理',s:'社員10人の工務店。担当者ごとに紙とExcelで顧客情報を管理。',k:'対応履歴が共有されず、同じ顧客に二重連絡している。',q:'最初の導入として最も適切なのは？（予算は小さく、会計や在庫は変えない）',o:['CRM','ERP','データレイク','RPA'],a:'顧客ごとの履歴を全員で共有することが目的なので、CRMが今回の条件に最も合う。',w:'ERPは会計や在庫まで含み範囲が広い。データレイクは分析用の生データ置き場。RPAは定型操作の自動化で、共有の仕組みにはならない。',b:'課題の範囲に合う仕組みを選ぶ',r:['CRM','顧客管理','ERP'],x:'入力項目を絞り、入力の担当と期限を決めないと使われなくなる。'},
+{f:0,l:2,t:'分散した販売情報',s:'雑貨店を5店とECを運営。店舗、EC、会計が別システム。',k:'毎週の手入力で集計が遅れ、欠品も起きる。',q:'どう改善しますか。仕組みと進め方を理由とともに説明してください。',a:'まず商品コードをそろえ、APIやiPaaSで店舗とECの販売を在庫・会計へ自動連携する。分析が必要ならDWHに集約する。全面入れ替えより小さな範囲から始め、欠品数と集計時間で効果を測る。',v:['原因（分断と手入力）を挙げたか','データの定義をそろえる点に触れたか','効果の測り方があるか'],b:'連携の前にデータの定義をそろえる',r:['データ連携','API','iPaaS','データウェアハウス','KPI'],x:'連携が止まったときの手作業手順と担当を決めておく。'},
+{f:0,l:3,t:'止められない古い基幹システム',s:'製造業。20年以上使う受注システムを24時間使用中。',k:'改修できる人が少なく、新しいECと連携できない。',q:'長時間の停止は許されず、早くEC連携も必要。最適な進め方は？',o:['APIで連携口を作り、機能ごとに段階的に移行する','全機能を一度に新システムへ切り替える','RPAを増やし、古いシステムは調査しない','全データをデータレイクに複製して刷新完了とする'],a:'停止できない条件では、連携を先に確保して段階移行するとリスクを分けられる。',w:'一括切替は失敗時の影響が大きい。RPA追加は複雑さが残る。複製だけでは受注処理は置き換わらない。',b:'段階移行で停止リスクを抑える',r:['レガシーシステム','API','マイクロサービス','DX'],x:'新旧併用中はデータの正本を決め、戻せる手順を用意する。'},
+{f:1,l:1,t:'一度きりの客が多い',s:'化粧品の通販。広告で新規客は増えている。',k:'2回目の購入が少ない。',q:'まず力を入れる施策は？（商品の評価は良く、購入後の連絡はしていない）',o:['購入者に使い方や補充時期を案内する','新規向け広告をさらに増やす','SEOで訪問者を増やす','初回限定の値引きを拡大する'],a:'商品評価が良く接点がないため、購入後の関係づくりが今回の条件では最優先。',w:'他の3つは主に新規獲得の施策で、2回目の購入の原因に届きにくい。',b:'獲得と継続は別の課題',r:['CRM','LTV','CAC'],x:'配信の同意を得て、頻度を抑える。再購入率を前後で比べる。'},
+{f:1,l:2,t:'広告費を増やしても伸びない',s:'家具EC。広告費を2倍にし、訪問者もほぼ2倍。',k:'どの流入元でも購入率が2%から1%に下がり、売上が横ばい。商品と価格は変えていない。',q:'最初に取る行動は？（同時期に購入画面を改修した）',o:['購入画面の離脱を調べ、改修前後の案をA/Bテストする','広告費をさらに2倍にする','全商品を値下げする','SNSの投稿数を増やす'],a:'訪問は増え、購入率が半減し、画面改修が重なったので、まず画面を検証する。',w:'広告増は漏れを広げる。値下げは利益を削る。投稿増は購入率低下に直接対応しない。',b:'売上を訪問数×購入率×単価に分解する',r:['コンバージョン','A/Bテスト','UI','ROAS'],x:'改修が原因と決めつけず、テストで確かめる。'},
+{f:1,l:3,t:'高いROASは本物か',s:'旅行予約アプリ。自社名の検索広告と会員向け広告のROASが非常に高い。',k:'広告がなくても予約した人が多い可能性がある。',q:'予算配分を決めるための検証と判断方法を説明してください。',a:'対象を広告あり・なしに無作為に分けるインクリメンタリティテストで純増を測る。純増の利益と費用を比べ、効果が小さい配信は段階的に減らす。長期・全体の配分はMMMも併用する。',v:['ROASと因果効果を区別したか','比較群を置いたか','利益と判断基準を示したか'],b:'相関ではなく純増で判断する',r:['ROAS','インクリメンタリティテスト','アトリビューション分析','MMM'],x:'季節要因と検証期間、競合に自社名広告を取られる影響も考える。'},
+{f:2,l:1,t:'眠る顧客データ',s:'スポーツ用品店。数年分の会員と購買のデータがある。',k:'重複や表記の違いがあり、活用できていない。',q:'AIを検討する前に最初にすることは？',o:['目的を決め、データクレンジングをする','高性能な生成AIを契約する','全会員に同じ割引を送る','保存容量を増やす'],a:'何を良くしたいかを決め、信頼できるデータに整えることが土台になる。',w:'AIや容量を足しても誤りは直らない。一律割引はデータを活用していない。',b:'目的とデータ品質が先',r:['データクレンジング','データ分析','データ可視化'],x:'利用目的の範囲と個人情報の扱いを確認する。'},
+{f:2,l:2,t:'問い合わせ対応の効率化',s:'家電メーカー。説明書は頻繁に更新される。',k:'同じ質問が多く、回答に時間がかかる。',q:'生成AIをどう活用しますか。注意点も書いてください。',a:'最新の説明書を検索して答えるRAGを使い、根拠の箇所を表示する。安全に関わる質問や自信の低い回答は人へ引き継ぐ。まず担当者の下書き支援で試し、解決時間と誤答率を測る。',v:['更新への対応を考えたか','誤答対策と人の確認があるか','効果指標があるか'],b:'更新される知識は検索して参照する',r:['RAG','LLM','ファインチューニング'],x:'古い文書の削除、閲覧権限、個人情報の入力制限が必要。'},
+{f:2,l:3,t:'当たらなくなった需要予測',s:'食品スーパー。以前は正確だった需要予測モデルを使用。',k:'近くに競合が開店し、廃棄と欠品が増えた。',q:'原因の調べ方と改善策を説明してください。',a:'商品・店舗別に誤差を確認し、入力データの欠損と客の行動変化を分けて調べる。競合開店や天候、販促を特徴に加えて再学習し、旧モデルと比べてから切り替える。MLOpsで監視し、急変時は人が補正する。',v:['データ不備と環境変化を分けたか','比較検証があるか','廃棄と欠品の両方を見たか'],b:'モデルは環境が変わると精度が落ちる',r:['機械学習','MLOps','データ可視化','KPI'],x:'予測精度だけでなく利益への影響で評価する。'},
+{f:3,l:1,t:'売れるほど苦しい',s:'弁当の宅配店。注文数は1.5倍。',k:'値引きクーポンで注文は増えたが、利益が増えない。配達は外部委託で1件ごとに費用がかかる。',q:'最初に確認すべきことは？',o:['1件あたりの限界利益と固定費','SNSのフォロワー数','総注文数だけ','競合のロゴ'],a:'1件ごとの費用があるため、売れるたびにいくら残るかを先に見る。',w:'ほかは利益の構造を示さない。',b:'限界利益＝売上高−変動費',r:['Contribution Margin','ユニットエコノミクス','ROI'],x:'例：価格800円、変動費750円なら残りは50円。値上げや配達のまとめ方を検討する。'},
+{f:3,l:2,t:'解約が多い定額サービス',s:'語学学習アプリの月額会員。',k:'チャーンレートが高い。',q:'どう分析し、何を改善しますか。',a:'登録月や流入元ごとのコホートで、いつ誰が辞めるかを見る。初月に多ければ初回設定や学習開始の支援を改善し、対象を分けて試して継続率とLTVで確かめる。',v:['分析してから施策を決めたか','時期と対象を分けたか','指標があるか'],b:'解約の時期と集団を特定する',r:['チャーンレート','コホート分析','LTV','サブスクリプション'],x:'解約手続きを分かりにくくする対策は信頼を失う。'},
+{f:3,l:3,t:'手数料を上げるべきか',s:'ハンドメイドの売買サイト。月間GMV10億円、Take Rate10%（収益1億円）。',k:'収益を増やしたい。調査では15%にするとGMVが3割減る見込み。一方、一部の出品者から有料の露出枠の要望がある。',q:'条件に最も合う施策は？',o:['任意の有料広告枠を小さく試す','手数料を全員15%にする','購入者に高額な入場料を課す','出品審査を廃止する'],a:'15%では7億円×15%＝1.05億円で増収はわずか、場の価値も下がる。要望のある任意の枠を小さく試し、需要を確かめるのが妥当。',w:'入場料は購入者を減らす。審査廃止は品質低下の恐れがあり、収益化の手段でもない。',b:'取り分と参加者数の両立',r:['GMV','Take Rate','ネットワーク効果','二面市場'],x:'広告だらけになると検索の信頼が下がる。広告表示を明記し、GMVも監視する。'},
+{f:4,l:1,t:'似た店が増えたカフェ',s:'駅前の個人カフェ。近くに似た価格の店が2軒開店。',k:'違いを打ち出せていない。',q:'打ち手を考える最初の枠組みとして適切なのは？',o:['3C分析','PDCA','4P','RPA'],a:'顧客・競合・自社を並べると、求められていて競合にない強みを探せる。',w:'4Pは狙いが決まった後の具体化、PDCAは実行と改善の回し方、RPAは自動化。',b:'差別化は顧客と競合の比較から',r:['3C分析','4P','競争優位性'],x:'現地観察と常連客の声で仮説を確かめる。'},
+{f:4,l:2,t:'シニア市場への参入',s:'若者向けのフィットネス企業。',k:'シニア向け事業を始めるか迷っている。',q:'何を分析し、どう参入を判断しますか。',a:'PESTで高齢化や制度、3Cで需要と競合、自社をSWOTで整理する。安全指導の人材など不足を確認し、1店舗の時間帯限定で試す。継続率と採算の基準で拡大を決める。',v:['外部と自社の両面を見たか','小さく検証するか','撤退・拡大の基準があるか'],b:'分析と小規模検証を組み合わせる',r:['PEST分析','3C分析','SWOT分析','アライアンス'],x:'医療や地域団体との提携も候補。健康に関する表現と安全管理に注意。'},
+{f:4,l:3,t:'主力部品の需要が減る',s:'精密加工の部品会社。売上の7割がエンジン部品。',k:'電動化で需要減が予想されるが、速さは不透明。',q:'強みを生かした成長戦略を説明してください。',a:'電動化の速さが違う複数のシナリオを描く。精密加工力を生かせる医療や産業機器などを顧客需要と参入条件で比べ、主力の利益を使って小さく投資する。指標の変化に応じて人材と設備を組み替える。',v:['不確実性を複数の未来で扱ったか','強みと新市場の結びつきがあるか','投資の順序と見直し基準があるか'],b:'変化に合わせて資源を組み替える',r:['シナリオプランニング','ダイナミック・ケイパビリティ','経済的な堀','経営戦略'],x:'新分野は認証や販路の壁がある。提携も検討する。'}
+];
+var CKEY='bizwords-case-v1',H={},cf='all',cl=0,ci=null,order=[],pick=null,done=false,draft='';
+try{var ct=localStorage.getItem(CKEY);if(ct)H=JSON.parse(ct)}catch(e){saveOK=false}
+function cids(){return CS.map(function(c,i){return i}).filter(function(i){return (cf=='all'||CS[i].f==cf)&&(!cl||CS[i].l==cl)})}
+function openCase(i){ci=i;pick=null;done=false;draft='';order=CS[i].o?shuf(CS[i].o.slice()):[]}
+function answer(){var c=CS[ci];if(c.o?pick===null:!draft.trim())return;done=true;var k='c'+(ci+1);(H[k]=H[k]||[]).push({d:new Date().toLocaleDateString('ja-JP'),a:c.o?order[pick]:draft,ok:c.o?order[pick]===c.o[0]:null});try{localStorage.setItem(CKEY,JSON.stringify(H))}catch(e){saveOK=false}}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+function sec(h,t){return '<p><b>'+h+'</b><br>'+t+'</p>'}
+var bk='',msg='';
+function exportData(){bk=JSON.stringify({app:'bizwords',S:{k:S.k,a:S.a,r:S.r},H:H});try{navigator.clipboard.writeText(bk).then(function(){msg='コピーしました。';render()},function(){msg='下の文字列を長押ししてコピーしてください。';render()})}catch(e){}msg='下の文字列を長押ししてコピーしてください。'}
+function importData(){var d;try{d=JSON.parse(bk.trim());if(d.app!='bizwords'||!d.S||!d.S.k||typeof d.S.a!='number'||typeof d.S.r!='number'||!d.H||Object.keys(d.H).some(function(k){return !Array.isArray(d.H[k])}))throw 0}catch(e){delete S.imp;msg='形式が正しくないため、復元しませんでした。';return}
+if(!S.imp){S.imp=1;msg='今の記録は置き換わります。';return}
+S=d.S;H=d.H;queue=null;quiz=null;save();try{localStorage.setItem(CKEY,JSON.stringify(H))}catch(e){saveOK=false}msg='復元しました。'}
+function caseView(){if(ci===null){return '<div class="row">'+LV.map(function(n,i){return btn('cl',i,n,i==cl?'p':'c')}).join('')+'</div><select class="w" id="cf"><option value="all">全分野</option>'+CF.map(function(n,i){return '<option value="'+i+'"'+(cf==i?' selected':'')+'>'+n+'</option>'}).join('')+'</select>'+cids().map(function(i){var c=CS[i];return btn('co',i,'問'+(i+1)+'　<b>'+c.t+'</b>'+(H['c'+(i+1)]?' ✓':'')+'<br><span class="s">'+CF[c.f]+'／'+LV[c.l]+'／'+(c.o?'選択式':'記述式')+'</span>')}).join('')}
+var c=CS[ci],log=H['c'+(ci+1)]||[];var h=btn('cb',0,'一覧へ','')+'<div class="box"><p class="s">問'+(ci+1)+'　'+CF[c.f]+'／'+LV[c.l]+'／'+(c.o?'選択式':'記述式')+'（架空のケース）</p><h1>'+c.t+'</h1>'+sec('状況',c.s)+sec('課題',c.k)+sec('問題',c.q)+'</div>';
+if(c.o)order.forEach(function(o,j){h+=btn('cp',j,o,'w'+(done?(o===c.o[0]?' ok':j===pick?' ng':''):(j===pick?' p':'')))});
+else h+='<textarea class="w" id="ta" rows="6" placeholder="自分の言葉で入力"'+(done?' readonly':'')+'>'+esc(draft)+'</textarea>';
+if(!done)return h+btn('ca',0,c.o?'解答を確認':'回答して模範解答を見る','w c p');
+h+='<div class="box">'+(c.o?'<p><b>'+(order[pick]===c.o[0]?'正解':'不正解')+'</b>（正解：'+c.o[0]+'）</p>'+sec('今回の条件で最も適切な理由',c.a)+sec('ほかの選択肢',c.w):sec('模範解答（一例）',c.a)+sec('評価の観点',c.v.join('<br>')))+sec('考え方の土台',c.b)+sec('注意点・追加知識',c.x)+sec('参考情報源',c.src||'特定の出典なし（一般的な考え方。未照合）')+'<p><b>関連用語</b><br>'+c.r.map(function(n){return btn('d',by[n],n,'l')}).join('　')+'</p></div>';
+h+='<p class="s">回答履歴<br>'+log.slice(-5).reverse().map(function(e){return e.d+'　'+(e.ok===null?'記述：':e.ok?'正解：':'不正解：')+esc(e.a)}).join('<br>')+'</p>';
+var l=cids(),n=l[l.indexOf(ci)+1];return h+(n===undefined?'':btn('co',n,'次の問題へ','w c p'))}
+function caseStats(){function f(t){var ids=CS.map(function(c,i){return i}).filter(t),n=0,ok=0,m=0;ids.forEach(function(i){var g=H['c'+(i+1)]||[];if(g.length)n++;g.forEach(function(e){if(e.ok!==null){m++;if(e.ok)ok++}})});return {n:n,t:ids.length,ok:ok,r:m?Math.round(ok/m*100)+'%':'—'}}
+var a=f(function(){return true}),h='<div class="box"><p><b>ケーススタディ</b><br>回答した問題 '+a.n+'/'+a.t+'問<br>正解 '+a.ok+'回・正答率 '+a.r+'（選択式）</p>';
+CF.forEach(function(name,k){var x=f(function(i){return CS[i].f==k});h+='<p>'+name+'　'+x.n+'/'+x.t+'問・正答率 '+x.r+'</p>'});
+[1,2,3].forEach(function(k){var x=f(function(i){return CS[i].l==k});h+='<p>'+LV[k]+'　'+x.n+'/'+x.t+'問・正答率 '+x.r+'</p>'});return h+'</div>'}
+var TABS=[['card','単語カード'],['test','テスト'],['list','用語一覧'],['case','ケース'],['stats','学習記録']];
 function render(){var h;if(detail!==null)h=btn('back',0,'戻る','')+'<div class="box"><h2>'+W[detail].n+'</h2>'+info(W[detail])+'</div>';
-else h=tab=='card'?card():tab=='test'?test():tab=='list'?sel()+'<input class="w" id="q" type="search" placeholder="用語を検索" value="'+q.replace(/[&"<]/g,'')+'"><div id="rows">'+rows()+'</div>':stats();
+else h=tab=='card'?card():tab=='test'?test():tab=='list'?sel()+'<input class="w" id="q" type="search" placeholder="用語を検索" value="'+q.replace(/[&"<]/g,'')+'"><div id="rows">'+rows()+'</div>':tab=='case'?caseView():stats()+caseStats();
 document.getElementById('app').innerHTML='<h1>BIZ WORDS</h1>'+(saveOK?'':'<p class="ng box">この環境では記録を保存できません。</p>')+h;
 document.getElementById('nav').innerHTML=TABS.map(function(t){return btn('tab',t[0],t[1],t[0]==tab?'on':'')}).join('')}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var a=b.dataset.a,v=b.dataset.v;
 if(a!='wipe')delete S.confirm;
 if(a=='tab'){tab=v;detail=null;open=false}
-if(a=='d')detail=+v;if(a=='back')detail=null;
+if(a=='lv'){lv=+v;queue=null;open=false}if(a!='imp')delete S.imp;if(a=='tab'){ci=null;msg=''}if(a=='exp')exportData();if(a=='imp')importData();if(a=='cl')cl=+v;if(a=='co')openCase(+v);if(a=='cb')ci=null;if(a=='cp'&&!done)pick=+v;if(a=='ca'&&!done)answer();if(a=='d')detail=+v;if(a=='back')detail=null;
 if(a=='flip')open=true;if(a=='again')queue=null;
 if(a=='mark'){var id=queue.shift();S.k[W[id].n]=+v;if(v=='0')queue.splice(3,0,id);open=false;save()}
 if(a=='start')makeQuiz();if(a=='reset')quiz=null;
 if(a=='ans'&&quiz.pick===null){var x=quiz.list[quiz.i];quiz.pick=+v;S.a++;if(+v==x.id){S.r++;quiz.score++}else{quiz.miss.push(x.id);S.k[W[x.id].n]=0}save()}
 if(a=='next'){quiz.i++;quiz.pick=null}
 if(a=='wipe'){if(S.confirm){S={k:{},a:0,r:0};queue=null;save()}else S.confirm=1}
-render();if(a!='ans'&&a!='wipe'&&window.scrollTo)window.scrollTo(0,0)});
-document.addEventListener('change',function(e){if(e.target.id=='cat'){cat=e.target.value;queue=null;open=false;render()}});
-document.addEventListener('input',function(e){if(e.target.id=='q'){q=e.target.value;document.getElementById('rows').innerHTML=rows()}});
+render();if(a!='ans'&&a!='wipe'&&a!='cp'&&a!='ca'&&a!='exp'&&a!='imp'&&window.scrollTo)window.scrollTo(0,0)});
+document.addEventListener('change',function(e){if(e.target.id=='cf'){cf=e.target.value;render()}if(e.target.id=='cat'){cat=e.target.value;queue=null;open=false;render()}});
+document.addEventListener('input',function(e){if(e.target.id=='bk')bk=e.target.value;if(e.target.id=='ta')draft=e.target.value;if(e.target.id=='q'){q=e.target.value;document.getElementById('rows').innerHTML=rows()}});
 render();
 </script></body></html>
